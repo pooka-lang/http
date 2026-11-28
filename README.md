@@ -6,9 +6,13 @@
 
 HTTP requests, responses, cookies and URLs for Pooka.
 
+## Installation
+
 ```sh
 pooka add pooka_http
 ```
+
+## Usage
 
 ```pooka
 module main
